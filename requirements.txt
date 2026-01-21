@@ -1,0 +1,7 @@
+confluent-kafka[avro]
+fastavro
+requests
+faker
+numpy
+pandas
+pyspark==3.5.0
