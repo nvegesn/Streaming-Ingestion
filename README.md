@@ -79,3 +79,4 @@ The data is stored in the `warehouse/` directory:
 ## Troubleshooting
 -   **Permission Denied**: If you see permission errors, ensure containers (Spark Workers) are running as `root` (configured in `docker-compose.yml`) or that the host `warehouse` directory has open permissions (`god mode`).
 -   **No Data**: Check `startOffsets` in `streaming_job.py`. It is set to `earliest` to catch up on old data. Ensure the Producer actually ran.
+# Streaming-Ingestion
